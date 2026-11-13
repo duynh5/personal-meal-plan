@@ -1,93 +1,13 @@
 {
   "metadata": {
-    "title": "Kế hoạch ăn 4 tuần từ 09/11/2026",
-    "startDate": "2026-11-09",
-    "endDate": "2026-12-06",
+    "title": "Kế hoạch ăn 4 tuần từ 16/11/2026",
+    "startDate": "2026-11-16",
+    "endDate": "2026-12-13",
     "timezone": "Asia/Ho_Chi_Minh",
-    "generatedAt": "2026-11-06T07:30:59.068Z",
+    "generatedAt": "2026-11-13T07:29:35.467Z",
     "planVariant": "nguyenfamily"
   },
   "weeks": [
-    {
-      "startDate": "09/11/2026",
-      "endDate": "13/11/2026",
-      "title": "Tuần 09/11/2026 - 13/11/2026",
-      "notes": [
-        "Có ngày chay âm lịch: Thứ 2 09/11/2026."
-      ],
-      "days": [
-        {
-          "date": "2026-11-09",
-          "displayDate": "09/11/2026",
-          "weekday": "Thứ 2",
-          "lunarDate": "1/10 âm lịch",
-          "breakfast": "xôi ngọt",
-          "main": "cơm chay tàu hủ rau củ",
-          "group": "vegetarian",
-          "groupLabel": "Chay",
-          "starch": "rice",
-          "soup": null,
-          "side": null,
-          "vegetarianDay": true
-        },
-        {
-          "date": "2026-11-10",
-          "displayDate": "10/11/2026",
-          "weekday": "Thứ 3",
-          "lunarDate": "2/10 âm lịch",
-          "breakfast": "mì gói (chay)",
-          "main": "cơm cá chưng tương + nắm mèo + bún tàu",
-          "group": "fish",
-          "groupLabel": "Cá",
-          "starch": "rice",
-          "soup": "canh bí đỏ",
-          "side": "bông bí xào",
-          "vegetarianDay": false
-        },
-        {
-          "date": "2026-11-11",
-          "displayDate": "11/11/2026",
-          "weekday": "Thứ 4",
-          "lunarDate": "3/10 âm lịch",
-          "breakfast": "cơm chiên trứng",
-          "main": "mì gà nước",
-          "group": "chickenEgg",
-          "groupLabel": "Gà/trứng",
-          "starch": "noodle",
-          "soup": null,
-          "side": null,
-          "vegetarianDay": false
-        },
-        {
-          "date": "2026-11-12",
-          "displayDate": "12/11/2026",
-          "weekday": "Thứ 5",
-          "lunarDate": "4/10 âm lịch",
-          "breakfast": "bánh mì má hải",
-          "main": "nui bò bầm",
-          "group": "beefPork",
-          "groupLabel": "Bò/heo",
-          "starch": "noodle",
-          "soup": null,
-          "side": null,
-          "vegetarianDay": false
-        },
-        {
-          "date": "2026-11-13",
-          "displayDate": "13/11/2026",
-          "weekday": "Thứ 6",
-          "lunarDate": "5/10 âm lịch",
-          "breakfast": "bánh cuốn tây hồ",
-          "main": "cơm cá hồi nướng",
-          "group": "fish",
-          "groupLabel": "Cá",
-          "starch": "rice",
-          "soup": "canh bầu",
-          "side": "đậu que xào",
-          "vegetarianDay": false
-        }
-      ]
-    },
     {
       "startDate": "16/11/2026",
       "endDate": "20/11/2026",
@@ -324,6 +244,86 @@
           "starch": "noodle",
           "soup": null,
           "side": null,
+          "vegetarianDay": false
+        }
+      ]
+    },
+    {
+      "startDate": "07/12/2026",
+      "endDate": "11/12/2026",
+      "title": "Tuần 07/12/2026 - 11/12/2026",
+      "notes": [
+        "Có ngày chay âm lịch: Thứ 4 09/12/2026."
+      ],
+      "days": [
+        {
+          "date": "2026-12-07",
+          "displayDate": "07/12/2026",
+          "weekday": "Thứ 2",
+          "lunarDate": "29/10 âm lịch",
+          "breakfast": "nui nước",
+          "main": "cơm heo bằm xào cà tím",
+          "group": "beefPork",
+          "groupLabel": "Bò/heo",
+          "starch": "rice",
+          "soup": "canh bí đỏ",
+          "side": "cà rốt xào",
+          "vegetarianDay": false
+        },
+        {
+          "date": "2026-12-08",
+          "displayDate": "08/12/2026",
+          "weekday": "Thứ 3",
+          "lunarDate": "30/10 âm lịch",
+          "breakfast": "cơm chiên trứng",
+          "main": "hủ tíu lẩu cá thác lác",
+          "group": "fish",
+          "groupLabel": "Cá",
+          "starch": "noodle",
+          "soup": null,
+          "side": null,
+          "vegetarianDay": false
+        },
+        {
+          "date": "2026-12-09",
+          "displayDate": "09/12/2026",
+          "weekday": "Thứ 4",
+          "lunarDate": "1/11 âm lịch",
+          "breakfast": "xôi ngọt",
+          "main": "cơm tàu hủ ky xào chay",
+          "group": "vegetarian",
+          "groupLabel": "Chay",
+          "starch": "rice",
+          "soup": null,
+          "side": null,
+          "vegetarianDay": true
+        },
+        {
+          "date": "2026-12-10",
+          "displayDate": "10/12/2026",
+          "weekday": "Thứ 5",
+          "lunarDate": "2/11 âm lịch",
+          "breakfast": "bánh mì má hải",
+          "main": "hủ tiếu xương",
+          "group": "beefPork",
+          "groupLabel": "Bò/heo",
+          "starch": "noodle",
+          "soup": null,
+          "side": null,
+          "vegetarianDay": false
+        },
+        {
+          "date": "2026-12-11",
+          "displayDate": "11/12/2026",
+          "weekday": "Thứ 6",
+          "lunarDate": "3/11 âm lịch",
+          "breakfast": "bánh cuốn tây hồ",
+          "main": "cơm cá hồi nướng",
+          "group": "fish",
+          "groupLabel": "Cá",
+          "starch": "rice",
+          "soup": "canh bầu",
+          "side": "cà rốt luộc",
           "vegetarianDay": false
         }
       ]

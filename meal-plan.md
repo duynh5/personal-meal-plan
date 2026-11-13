@@ -1,42 +1,4 @@
-# Kế hoạch ăn 4 tuần từ 09/11/2026
-
-## Tuần 09/11/2026 - 13/11/2026
-
-Ghi chú: Có ngày chay âm lịch: Thứ 2 09/11/2026.
-
-### Thứ 2 - 09/11/2026
-
-- Ngày âm: 1/10 âm lịch
-- Bữa sáng: xôi ngọt
-- Món chính: cơm chay tàu hủ rau củ
-
-### Thứ 3 - 10/11/2026
-
-- Ngày âm: 2/10 âm lịch
-- Bữa sáng: mì gói (chay)
-- Món mặn chính: cơm cá chưng tương + nắm mèo + bún tàu
-- Món canh: canh bí đỏ
-- Món xào/luộc: bông bí xào
-
-### Thứ 4 - 11/11/2026
-
-- Ngày âm: 3/10 âm lịch
-- Bữa sáng: cơm chiên trứng
-- Món mặn chính: mì gà nước
-
-### Thứ 5 - 12/11/2026
-
-- Ngày âm: 4/10 âm lịch
-- Bữa sáng: bánh mì má hải
-- Món mặn chính: nui bò bầm
-
-### Thứ 6 - 13/11/2026
-
-- Ngày âm: 5/10 âm lịch
-- Bữa sáng: bánh cuốn tây hồ
-- Món mặn chính: cơm cá hồi nướng
-- Món canh: canh bầu
-- Món xào/luộc: đậu que xào
+# Kế hoạch ăn 4 tuần từ 16/11/2026
 
 ## Tuần 16/11/2026 - 20/11/2026
 
@@ -157,3 +119,41 @@ Ghi chú: Không có ngày chay mùng 1 hoặc rằm âm lịch trong các ngày
 - Ngày âm: 26/10 âm lịch
 - Bữa sáng: xôi chiên nc tương
 - Món mặn chính: bánh canh cá
+
+## Tuần 07/12/2026 - 11/12/2026
+
+Ghi chú: Có ngày chay âm lịch: Thứ 4 09/12/2026.
+
+### Thứ 2 - 07/12/2026
+
+- Ngày âm: 29/10 âm lịch
+- Bữa sáng: nui nước
+- Món mặn chính: cơm heo bằm xào cà tím
+- Món canh: canh bí đỏ
+- Món xào/luộc: cà rốt xào
+
+### Thứ 3 - 08/12/2026
+
+- Ngày âm: 30/10 âm lịch
+- Bữa sáng: cơm chiên trứng
+- Món mặn chính: hủ tíu lẩu cá thác lác
+
+### Thứ 4 - 09/12/2026
+
+- Ngày âm: 1/11 âm lịch
+- Bữa sáng: xôi ngọt
+- Món chính: cơm tàu hủ ky xào chay
+
+### Thứ 5 - 10/12/2026
+
+- Ngày âm: 2/11 âm lịch
+- Bữa sáng: bánh mì má hải
+- Món mặn chính: hủ tiếu xương
+
+### Thứ 6 - 11/12/2026
+
+- Ngày âm: 3/11 âm lịch
+- Bữa sáng: bánh cuốn tây hồ
+- Món mặn chính: cơm cá hồi nướng
+- Món canh: canh bầu
+- Món xào/luộc: cà rốt luộc
